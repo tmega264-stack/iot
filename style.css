@@ -1,0 +1,208 @@
+/* простий базовий стиль */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f6f8fb;
+  color: #111827;
+}
+
+.wrap {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* header */
+.top {
+  background: #fff;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.top .wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 72px;
+}
+
+.brand__name {
+  font-weight: 700;
+}
+
+.menu a {
+  text-decoration: none;
+  color: #334155;
+  margin-left: 14px;
+  font-size: 14px;
+}
+
+.menu a:hover {
+  color: #111827;
+}
+
+.burger {
+  display: none;
+  font-size: 22px;
+  background: transparent;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+
+/* hero */
+.hero {
+  padding: 44px 0 28px;
+}
+
+.hero__box {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  padding: 36px;
+}
+
+.hero h1 {
+  margin: 0 0 10px;
+  font-size: 28px;
+}
+
+.sub {
+  margin: 0 0 16px;
+  color: #475569;
+  line-height: 1.5;
+  font-size: 14px;
+}
+
+.btn {
+  display: inline-block;
+  text-decoration: none;
+  background: #06b6d4; /* accent */
+  color: #fff;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.btn:hover { opacity: 0.9; }
+
+/* sections */
+.section {
+  padding: 22px 0;
+}
+
+.section h2 {
+  margin: 0 0 12px;
+  font-size: 18px;
+}
+
+.text {
+  margin: 0;
+  color: #475569;
+  line-height: 1.6;
+  font-size: 14px;
+}
+
+.mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+
+/* cards */
+.cards {
+  display: flex;
+  gap: 22px;
+}
+
+.card {
+  width: 100%;
+  background: transparent;
+  padding: 14px 10px;
+}
+
+.dot {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #06b6d4;
+  margin-bottom: 10px;
+}
+
+.card__title {
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.card__text {
+  font-size: 12px;
+  color: #475569;
+  line-height: 1.4;
+}
+
+/* footer */
+.foot {
+  margin-top: 34px;
+  background: #fff;
+  border-top: 1px solid #e5e7eb;
+}
+
+.foot__box {
+  padding: 24px 0;
+  text-align: center;
+}
+
+.foot__title {
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.foot__text {
+  color: #475569;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+.foot__copy {
+  color: #64748b;
+  font-size: 12px;
+}
+
+/* адаптивність (простенько) */
+@media (max-width: 768px) {
+  .top .wrap {
+    height: auto;
+    padding: 12px 20px;
+  }
+
+  .burger { display: inline-block; }
+
+  .menu {
+    display: none;
+    width: 100%;
+    padding: 10px 0 0;
+  }
+
+  .menu a {
+    display: block;
+    margin: 0;
+    padding: 10px 0;
+    border-top: 1px solid #eef2f7;
+  }
+
+  .hero__box { padding: 22px; }
+  .hero h1 { font-size: 22px; }
+
+  .btn { width: 100%; text-align: center; }
+
+  .cards {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .card {
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 14px;
+  }
+}
