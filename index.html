@@ -3,10 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>IoT Hub</title>
-  <link rel="stylesheet" href="style.css">
+  <title>IoT Hub — Головна</title>
+  <link rel="stylesheet" href="styles/main.css">
 </head>
-
 <body>
 
 <header class="top">
@@ -15,125 +14,86 @@
       <span class="brand__name">IoT Hub</span>
     </div>
 
-    <nav class="nav" aria-label="Навігація">
-      <a class="nav__icon" href="#about" aria-label="Про IoT" title="Про IoT">
-        <svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20a10 10 0 0 0 0-20Zm1 15h-2v-6h2v6Zm0-8h-2V7h2v2Z"/></svg>
-      </a>
-      <a class="nav__icon" href="#how" aria-label="Як працює" title="Як працює">
-        <svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a7 7 0 0 0-4 12.7V18a2 2 0 0 0 2 2h4a2 2 0 0 0 2-2v-3.3A7 7 0 0 0 12 2Zm2 16h-4v-1h4v1Zm0-3h-4v-1.2a1 1 0 0 0-.5-.86A5 5 0 1 1 14.5 13a1 1 0 0 0-.5.86V15Z"/></svg>
-      </a>
-      <a class="nav__icon" href="#features" aria-label="Компоненти" title="Компоненти">
-        <svg viewBox="0 0 24 24"><path fill="currentColor" d="M4 4h7v7H4V4Zm9 0h7v7h-7V4ZM4 13h7v7H4v-7Zm9 0h7v7h-7v-7Z"/></svg>
-      </a>
-      <a class="nav__icon" href="#use" aria-label="Застосування" title="Застосування">
-        <svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2l1.3 5.2L18 9l-4.7 1.8L12 16l-1.3-5.2L6 9l4.7-1.8L12 2Z"/></svg>
-      </a>
-      <a class="nav__icon" href="#contacts" aria-label="Контакти" title="Контакти">
-        <svg viewBox="0 0 24 24"><path fill="currentColor" d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 4-8 5-8-5V6l8 5 8-5v2Z"/></svg>
-      </a>
+    <nav class="nav" aria-label="Головна навігація">
+      <a class="nav__link" href="index.html">Головна</a>
+      <a class="nav__link" href="info.html">Про IoT</a>
+      <a class="nav__link" href="gallery.html">Галерея</a>
+      <a class="nav__link" href="contacts.html">Контакти</a>
     </nav>
   </div>
 </header>
 
 <main>
-
-<section class="hero" id="about">
-  <div class="wrap hero__box">
-    <h1>Основні компоненти Інтернету речей</h1>
-    <p class="sub">
-      Інтернет речей (IoT) — це підхід, коли фізичні пристрої (датчики, контролери, “розумна” техніка)
-      збирають дані та обмінюються ними через мережу. Це дозволяє автоматизувати процеси та
-      отримувати інформацію в реальному часі.
-    </p>
-    <div class="hero__mini">
-      На цьому сайті коротко зібрано базові поняття: як працює IoT, з яких частин складається система та де це застосовується.
+  <section class="hero" id="about">
+    <div class="wrap hero__box">
+      <h1>Інтернет речей (IoT) простими словами</h1>
+      <p class="sub">
+        IoT — це підхід, коли фізичні пристрої (датчики, контролери, “розумна” техніка) збирають дані та
+        обмінюються ними через Інтернет. Такі рішення допомагають автоматизувати процеси, економити ресурси
+        та отримувати інформацію в реальному часі.
+      </p>
+      <p class="hero__mini">
+        На цьому сайті зібрано основи: з чого складається IoT-система, як вона працює та де використовується.
+      </p>
+      <a class="btn btn--gradient" href="#features">Дізнатись більше</a>
     </div>
-    <a class="btn btn--gradient" href="#features">Дізнатись більше</a>
-  </div>
-</section>
+  </section>
 
-<section class="section" id="how">
-  <div class="wrap">
-    <h2>Як працює IoT (коротко)</h2>
-    <p class="text">
-      Типова IoT-система має три кроки: <b>збір даних</b> (датчики), <b>передача</b> (мережа: Wi-Fi, BLE, мобільний інтернет)
-      та <b>обробка</b> (сервер або хмара). Після обробки система може показувати інформацію користувачу
-      або автоматично виконувати дії (наприклад, увімкнути світло чи надіслати сповіщення).
-    </p>
-    <div class="twoCol">
-      <div class="infoBox">
-        <div class="infoTitle">Приклад</div>
-        <div class="infoText">
-          Датчик температури передає значення у хмару. Якщо температура нижча за норму, система вмикає опалення та надсилає повідомлення.
-        </div>
-      </div>
-      <div class="infoBox">
-        <div class="infoTitle">Чому це важливо</div>
-        <div class="infoText">
-          IoT допомагає економити ресурси, підвищувати безпеку та автоматизувати рутинні процеси в побуті й бізнесі.
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
+  <section class="section" id="features">
+    <div class="wrap">
+      <h2>Основні компоненти IoT</h2>
 
-<section class="section" id="features">
-  <div class="wrap">
-    <h2>Компоненти IoT</h2>
+      <div class="cards">
+        <article class="card">
+          <img class="card__img" src="images/sensor1.jpg" alt="Датчики та електроніка">
+          <div class="card__title">Датчики</div>
+          <div class="card__text">
+            Збирають дані: температура, рух, освітлення, вологість. Саме з них починається будь-яка IoT-система.
+          </div>
+        </article>
 
-    <div class="cards">
-      <div class="card">
-        <img class="card__img" src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=900&q=80" alt="Датчики та електроніка">
-        <div class="card__title">Датчики</div>
-        <div class="card__text">Збирають дані з навколишнього середовища (температура, рух, світло тощо)</div>
-      </div>
+        <article class="card">
+          <img class="card__img" src="images/network.jpg" alt="Мережа та передача даних">
+          <div class="card__title">Мережа</div>
+          <div class="card__text">
+            Передає дані між пристроями та сервером (Wi-Fi, BLE, 4G/5G). Від якості зв’язку залежить стабільність.
+          </div>
+        </article>
 
-      <div class="card">
-        <img class="card__img" src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80" alt="Мережеві з’єднання та дані">
-        <div class="card__title">Мережа</div>
-        <div class="card__text">Передає інформацію між пристроями та серверами (Wi-Fi, BLE, 4G/5G)</div>
-      </div>
-
-      <div class="card">
-        <img class="card__img" src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=900&q=80" alt="Хмарні технології">
-        <div class="card__title">Хмарні сервіси</div>
-        <div class="card__text">Зберігають, аналізують дані та дозволяють керувати пристроями</div>
+        <article class="card">
+          <img class="card__img" src="images/cloud.jpg" alt="Хмарні сервіси">
+          <div class="card__title">Хмара / Сервер</div>
+          <div class="card__text">
+            Зберігає та обробляє інформацію, формує аналітику і дозволяє керувати пристроями через застосунок або веб.
+          </div>
+        </article>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<section class="section" id="use">
-  <div class="wrap">
-    <h2>Застосування</h2>
-    <p class="text">
-      Інтернет речей застосовують у різних сферах. У побуті це “розумний дім” (освітлення, клімат, охорона).
-      У промисловості — моніторинг обладнання та попередження аварій. У медицині — дистанційні датчики
-      для контролю стану пацієнтів. У транспорті — відстеження маршрутів, логістика та безпека.
-    </p>
-    <p class="text">
-      Головна ідея IoT — <b>збір даних → аналіз → дія</b>. Це робить системи більш ефективними та зручними для користувача.
-    </p>
-  </div>
-</section>
-
-<section class="section" id="contacts">
-  <div class="wrap">
-    <h2>Контакти</h2>
-    <p class="text">Навчальний проєкт. Email: 23fmif.ye.lushchak@std.udu.edu.ua</p>
-  </div>
-</section>
-
+  <section class="section" id="use">
+    <div class="wrap">
+      <h2>Де застосовується IoT</h2>
+      <p class="text">
+        У побуті це “розумний дім”: освітлення, клімат, охорона. У промисловості — моніторинг обладнання та
+        попередження аварій. У медицині — дистанційний контроль показників. У транспорті — логістика, трекінг, безпека.
+      </p>
+      <p class="text">
+        Типова логіка роботи: <b>збір даних → аналіз → дія</b>. Саме тому IoT часто дає економію часу і ресурсів.
+      </p>
+      <a class="btn btn--gradient" href="info.html">Перейти до сторінки “Про IoT”</a>
+    </div>
+  </section>
 </main>
 
 <footer class="foot">
   <div class="wrap foot__box">
-    <div class="foot__title">IoT Hub</div>
-    <div class="foot__text">Навчальний проєкт з вебтехнологій</div>
-    <div class="foot__copy">© 2026</div>
+    <div class="foot__row">Автор: <b>Єгор Лущак</b></div>
+    <div class="foot__row">Тема курсової: <b>Розробка вебсайту, присвяченого інтернету речей</b></div>
+    <div class="foot__row">© 2026</div>
   </div>
 </footer>
 
-<script src="script.js"></script>
+<script src="scripts/main.js"></script>
 </body>
 </html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IoT Hub — Галерея</title>
+  <link rel="stylesheet" href="styles/main.css">
+  <link rel="stylesheet" href="styles/gallery.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap header__inner">
+    <div class="brand">
+      <span class="brand__name">IoT Hub</span>
+    </div>
+
+    <nav class="nav" aria-label="Головна навігація">
+      <a class="nav__link" href="index.html">Головна</a>
+      <a class="nav__link" href="info.html">Про IoT</a>
+      <a class="nav__link" href="gallery.html">Галерея</a>
+      <a class="nav__link" href="contacts.html">Контакти</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="section">
+    <div class="wrap">
+      <h1 class="pageTitle">Фотогалерея IoT</h1>
+      <p class="text">
+        На сторінці показано набір зображень на тему IoT. Галерея реалізована через CSS Grid, а при наведенні
+        фотографії трохи збільшуються.
+      </p>
+
+      <div class="galleryGrid">
+        <img class="gImg" src="images/iot1.jpg" alt="IoT фото 1">
+        <img class="gImg" src="images/iot2.jpg" alt="IoT фото 2">
+        <img class="gImg" src="images/iot3.jpg" alt="IoT фото 3">
+        <img class="gImg" src="images/iot4.jpg" alt="IoT фото 4">
+      </div>
+
+      <div class="videoBox">
+        <h2>Відео про IoT</h2>
+        <p class="text">
+          Вбудоване відео з YouTube з атрибутом <b>loading="lazy"</b>, щоб не погіршувати завантаження сторінки.
+        </p>
+        <div class="iframeWrap">
+          <iframe
+            loading="lazy"
+            src="https://www.youtube.com/embed/6mBO2vqLv38"
+            title="IoT Video"
+            allowfullscreen>
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__box">
+    <div class="foot__row">Автор: <b>Єгор Лущак</b></div>
+    <div class="foot__row">Тема курсової: <b>Розробка вебсайту, присвяченого інтернету речей</b></div>
+    <div class="foot__row">© 2026</div>
+  </div>
+</footer>
+
+<script src="scripts/main.js"></script>
+</body>
+</html>
