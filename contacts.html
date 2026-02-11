@@ -1,55 +1,517 @@
 <!DOCTYPE html>
 <html lang="uk">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>IoT Hub — Контакти</title>
-  <link rel="stylesheet" href="styles/main.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакти | IoT Nexus</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/contacts.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌐</text></svg>">
 </head>
 <body>
+    <!-- Частицы на фоне -->
+    <div class="particles-container" id="particles"></div>
+    
+    <!-- Шапка сайта -->
+    <header class="site-header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-satellite-dish"></i>
+                    </div>
+                    <span class="gradient-text">IoT Nexus</span>
+                </a>
+                
+                <nav class="main-nav">
+                    <ul>
+                        <li><a href="index.html" class="nav-link">Головна</a></li>
+                        <li><a href="info.html" class="nav-link">Технології</a></li>
+                        <li><a href="gallery.html" class="nav-link">Галерея</a></li>
+                        <li><a href="contacts.html" class="nav-link active">Контакти</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
 
-<header class="top">
-  <div class="wrap header__inner">
-    <div class="brand">
-      <span class="brand__name">IoT Hub</span>
-    </div>
+    <!-- Герой секция -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content animate-fade-in-up">
+                <h1 class="gradient-text">Зв'яжіться <span class="shimmer">з нами</span></h1>
+                <p class="hero-subtitle">Маєте питання щодо IoT рішень? Наша команда експертів готова допомогти</p>
+                
+                <div class="hero-contact-info">
+                    <div class="contact-method">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Телефон</h4>
+                            <p>+38 (044) 123-45-67</p>
+                        </div>
+                    </div>
+                    <div class="contact-method">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@iot-nexus.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-method">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Години роботи</h4>
+                            <p>Пн-Пт: 9:00 - 18:00</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-    <nav class="nav" aria-label="Головна навігація">
-      <a class="nav__link" href="index.html">Головна</a>
-      <a class="nav__link" href="info.html">Про IoT</a>
-      <a class="nav__link" href="gallery.html">Галерея</a>
-      <a class="nav__link" href="contacts.html">Контакти</a>
-    </nav>
-  </div>
-</header>
+    <!-- Основной контент -->
+    <main class="main-content">
+        <!-- Контактная форма и информация -->
+        <section class="section">
+            <div class="container">
+                <div class="contact-grid">
+                    <!-- Контактная форма -->
+                    <div class="contact-form-container animate-fade-in-left">
+                        <div class="section-header">
+                            <h2>Надішліть повідомлення</h2>
+                            <p>Заповніть форму нижче і ми зв'яжемося з вами найближчим часом</p>
+                        </div>
 
-<main>
-  <section class="section">
-    <div class="wrap">
-      <h1 class="pageTitle">Контакти</h1>
-      <p class="text">
-        Це навчальний проєкт для курсової роботи з вебтехнологій. Тут можна залишити контактні дані або короткий опис.
-      </p>
+                        <form id="contact-form" class="contact-form">
+                            <div class="form-group">
+                                <label for="name">
+                                    <i class="fas fa-user"></i> Ваше ім'я *
+                                </label>
+                                <input type="text" id="name" name="name" required 
+                                       placeholder="Введіть ваше повне ім'я">
+                                <div class="error-message" id="name-error"></div>
+                            </div>
 
-      <div class="contactCard">
-        <div class="contactRow"><b>Email:</b> 23fmif.ye.lushchak@std.udu.edu.ua</div>
-        <div class="contactRow"><b>Місто:</b> Київ / Україна</div>
-        <div class="contactRow"><b>Проєкт:</b> IoT інформаційний сайт</div>
-      </div>
+                            <div class="form-group">
+                                <label for="email">
+                                    <i class="fas fa-envelope"></i> Email адреса *
+                                </label>
+                                <input type="email" id="email" name="email" required 
+                                       placeholder="example@email.com">
+                                <div class="error-message" id="email-error"></div>
+                            </div>
 
-      <a class="btn btn--gradient" href="index.html">Повернутись на головну</a>
-    </div>
-  </section>
-</main>
+                            <div class="form-group">
+                                <label for="phone">
+                                    <i class="fas fa-phone"></i> Телефон
+                                </label>
+                                <input type="tel" id="phone" name="phone" 
+                                       placeholder="+38 (XXX) XXX-XX-XX">
+                            </div>
 
-<footer class="foot">
-  <div class="wrap foot__box">
-    <div class="foot__row">Автор: <b>Єгор Лущак</b></div>
-    <div class="foot__row">Тема курсової: <b>Розробка вебсайту, присвяченого інтернету речей</b></div>
-    <div class="foot__row">© 2026</div>
-  </div>
-</footer>
+                            <div class="form-group">
+                                <label for="company">
+                                    <i class="fas fa-building"></i> Компанія
+                                </label>
+                                <input type="text" id="company" name="company" 
+                                       placeholder="Назва вашої компанії">
+                            </div>
 
-<script src="scripts/main.js"></script>
+                            <div class="form-group">
+                                <label for="subject">
+                                    <i class="fas fa-tag"></i> Тема запиту *
+                                </label>
+                                <select id="subject" name="subject" required>
+                                    <option value="">Оберіть тему</option>
+                                    <option value="consultation">Консультація</option>
+                                    <option value="partnership">Співпраця</option>
+                                    <option value="support">Технічна підтримка</option>
+                                    <option value="demo">Запит на демо</option>
+                                    <option value="other">Інше</option>
+                                </select>
+                                <div class="error-message" id="subject-error"></div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">
+                                    <i class="fas fa-comment-alt"></i> Повідомлення *
+                                </label>
+                                <textarea id="message" name="message" rows="6" required 
+                                          placeholder="Опишіть детально ваше питання або пропозицію..."></textarea>
+                                <div class="error-message" id="message-error"></div>
+                            </div>
+
+                            <div class="form-group checkbox">
+                                <input type="checkbox" id="privacy" name="privacy" required>
+                                <label for="privacy">
+                                    Я погоджуюсь з обробкою персональних даних та 
+                                    <a href="#">політикою конфіденційності</a>
+                                </label>
+                                <div class="error-message" id="privacy-error"></div>
+                            </div>
+
+                            <div class="form-actions">
+                                <button type="submit" class="btn btn-primary">
+                                    <i class="fas fa-paper-plane"></i> Надіслати повідомлення
+                                </button>
+                                <button type="reset" class="btn btn-secondary">
+                                    <i class="fas fa-redo"></i> Очистити форму
+                                </button>
+                            </div>
+
+                            <div class="form-status" id="form-status"></div>
+                        </form>
+                    </div>
+
+                    <!-- Контактная информация -->
+                    <div class="contact-info-container animate-fade-in-right">
+                        <div class="section-header">
+                            <h2>Наша локація</h2>
+                            <p>Відвідайте наш офіс або зв'яжіться з відділами</p>
+                        </div>
+
+                        <div class="office-card">
+                            <div class="office-header">
+                                <div class="office-icon">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div>
+                                    <h3>Головний офіс</h3>
+                                    <p>Київ, Україна</p>
+                                </div>
+                            </div>
+                            
+                            <div class="office-details">
+                                <div class="detail">
+                                    <i class="fas fa-location-dot"></i>
+                                    <div>
+                                        <strong>Адреса</strong>
+                                        <p>вул. Технологічна, 42<br>Київ, 02000</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="detail">
+                                    <i class="fas fa-phone"></i>
+                                    <div>
+                                        <strong>Телефон</strong>
+                                        <p>+38 (044) 123-45-67</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="detail">
+                                    <i class="fas fa-envelope"></i>
+                                    <div>
+                                        <strong>Email</strong>
+                                        <p>office@iot-nexus.com</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="detail">
+                                    <i class="fas fa-clock"></i>
+                                    <div>
+                                        <strong>Години роботи</strong>
+                                        <p>Пн-Пт: 9:00-18:00<br>Субота: 10:00-15:00</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Карта -->
+                        <div class="map-container">
+                            <div class="map-placeholder">
+                                <i class="fas fa-map"></i>
+                                <p>Інтерактивна карта буде тут</p>
+                            </div>
+                            <div class="map-actions">
+                                <button class="btn btn-outline">
+                                    <i class="fas fa-directions"></i> Прокласти маршрут
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Отделы -->
+                        <div class="departments">
+                            <h3>Відділи компанії</h3>
+                            <div class="department-list">
+                                <div class="department">
+                                    <i class="fas fa-headset"></i>
+                                    <div>
+                                        <h4>Підтримка клієнтів</h4>
+                                        <p>support@iot-nexus.com</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="department">
+                                    <i class="fas fa-handshake"></i>
+                                    <div>
+                                        <h4>Відділ продажів</h4>
+                                        <p>sales@iot-nexus.com</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="department">
+                                    <i class="fas fa-briefcase"></i>
+                                    <div>
+                                        <h4>Кар'єра</h4>
+                                        <p>career@iot-nexus.com</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="department">
+                                    <i class="fas fa-newspaper"></i>
+                                    <div>
+                                        <h4>Прес-служба</h4>
+                                        <p>press@iot-nexus.com</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section class="section bg-dark">
+            <div class="container">
+                <div class="section-header animate-fade-in-up">
+                    <h2>Часті запитання</h2>
+                    <p>Знайдіть відповіді на популярні питання</p>
+                </div>
+
+                <div class="faq-container">
+                    <div class="faq-item animate-on-scroll">
+                        <div class="faq-question">
+                            <h3>Як розпочати роботу з IoT Nexus?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Для початку роботи рекомендуємо заповнити контактну форму або зв'язатися з нашим відділом продажів. Ми проведемо безкоштовну консультацію та допоможемо визначити оптимальне рішення для ваших потреб.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item animate-on-scroll">
+                        <div class="faq-question">
+                            <h3>Скільки коштує впровадження IoT рішень?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Вартість залежить від масштабу проекту, кількості пристроїв та складності інтеграції. Ми пропонуємо гнучкі тарифи та індивідуальні рішення. Середня окупність інвестицій складає 6-12 місяців.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item animate-on-scroll">
+                        <div class="faq-question">
+                            <h3>Чи підтримуєте ви існуючі системи?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Так, наші рішення мають відкриті API та підтримують інтеграцію з більшістю популярних систем: SAP, Oracle, Microsoft Dynamics та іншими корпоративними рішеннями.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item animate-on-scroll">
+                        <div class="faq-question">
+                            <h3>Як забезпечена безпека даних?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Ми використовуємо end-to-end шифрування, двофакторну аутентифікацію та відповідаємо міжнародним стандартам безпеки ISO 27001. Усі дані зберігаються в secure data centers з регулярними аудитами.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item animate-on-scroll">
+                        <div class="faq-question">
+                            <h3>Чи є технічна підтримка 24/7?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Так, наша технічна підтримка працює цілодобово 7 днів на тиждень. Ви можете зв'язатися з нами через телефон, email або онлайн-чат на сайті.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Команда -->
+        <section class="section">
+            <div class="container">
+                <div class="section-header animate-fade-in-up">
+                    <h2>Наша команда</h2>
+                    <p>Зустрічайте експертів, які стоять за нашими рішеннями</p>
+                </div>
+
+                <div class="team-grid">
+                    <div class="team-member animate-on-scroll">
+                        <div class="member-photo">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&q=80" alt="CEO">
+                        </div>
+                        <div class="member-info">
+                            <h3>Олександр Коваленко</h3>
+                            <p class="position">CEO & Засновник</p>
+                            <p class="bio">15+ років досвіду в IoT та вбудованих системах</p>
+                            <div class="member-contact">
+                                <a href="mailto:ceo@iot-nexus.com">
+                                    <i class="fas fa-envelope"></i>
+                                </a>
+                                <a href="#">
+                                    <i class="fab fa-linkedin-in"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="team-member animate-on-scroll">
+                        <div class="member-photo">
+                            <img src="https://plus.unsplash.com/premium_photo-1689551670902-19b441a6afde?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="CTO">
+                        </div>
+                        <div class="member-info">
+                            <h3>Марія Петренко</h3>
+                            <p class="position">CTO</p>
+                            <p class="bio">Експерт в AI та машинному навчанні для IoT</p>
+                            <div class="member-contact">
+                                <a href="mailto:cto@iot-nexus.com">
+                                    <i class="fas fa-envelope"></i>
+                                </a>
+                                <a href="#">
+                                    <i class="fab fa-linkedin-in"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="team-member animate-on-scroll">
+                        <div class="member-photo">
+                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&q=80" alt="Head of Sales">
+                        </div>
+                        <div class="member-info">
+                            <h3>Андрій Шевченко</h3>
+                            <p class="position">Директор з продажів</p>
+                            <p class="bio">Спеціалізація: корпоративні IoT рішення</p>
+                            <div class="member-contact">
+                                <a href="mailto:sales@iot-nexus.com">
+                                    <i class="fas fa-envelope"></i>
+                                </a>
+                                <a href="#">
+                                    <i class="fab fa-linkedin-in"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="team-member animate-on-scroll">
+                        <div class="member-photo">
+                            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&q=80" alt="Head of Support">
+                        </div>
+                        <div class="member-info">
+                            <h3>Катерина Бойко</h3>
+                            <p class="position">Керівник підтримки</p>
+                            <p class="bio">10+ років в технічній підтримці та Customer Success</p>
+                            <div class="member-contact">
+                                <a href="mailto:support@iot-nexus.com">
+                                    <i class="fas fa-envelope"></i>
+                                </a>
+                                <a href="#">
+                                    <i class="fab fa-linkedin-in"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="section bg-dark">
+            <div class="container">
+                <div class="cta-container animate-scale-in">
+                    <div class="cta-content">
+                        <h2>Готові до IoT революції?</h2>
+                        <p>Заплануйте безкоштовну консультацію з нашим експертом</p>
+                        <div class="cta-actions">
+                            <a href="#contact-form" class="btn btn-primary">
+                                <i class="fas fa-calendar-check"></i> Забронювати консультацію
+                            </a>
+                            <a href="tel:+380441234567" class="btn btn-outline">
+                                <i class="fas fa-phone"></i> Зателефонувати зараз
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Футер -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <a href="index.html" class="logo">
+                        <div class="logo-icon">
+                            <i class="fas fa-satellite-dish"></i>
+                        </div>
+                        <span class="gradient-text">IoT Nexus</span>
+                    </a>
+                    <p>Майбутнє технологій вже сьогодні</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Контакти</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Київ, вул. Технологічна, 42</li>
+                        <li><i class="fas fa-phone"></i> +38 (044) 123-45-67</li>
+                        <li><i class="fas fa-envelope"></i> info@iot-nexus.com</li>
+                        <li><i class="fas fa-clock"></i> Пн-Пт: 9:00-18:00</li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Швидкі посилання</h4>
+                    <ul>
+                        <li><a href="#contact-form">Написати нам</a></li>
+                        <li><a href="#">Завантажити брошуру</a></li>
+                        <li><a href="#">Записатися на демо</a></li>
+                        <li><a href="#">Кар'єра</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-newsletter">
+                    <h4>Розсилка</h4>
+                    <p>Отримуйте новини про IoT інновації</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Ваш email" required>
+                        <button type="submit">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                   <p>© 2026 IoT Nexus. Всі права захищені.</p>
+                <p> Тема: Інтернет речей (IoT)</p>
+                <div class="footer-legal">
+                    <a href="#">Політика конфіденційності</a>
+                    <a href="#">Умови використання</a>
+                    <a href="#">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Скрипты -->
+    <script src="js/animations.js"></script>
+    <script src="js/forms.js"></script>
+    <script src="js/contacts.js"></script>
 </body>
 </html>
